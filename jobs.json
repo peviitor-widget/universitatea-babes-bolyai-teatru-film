@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "url": "https://pompeulei.ro/cariere/creator-continut-video",
+    "title": "Creator continut video",
+    "company": "POMPEULEI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.544Z",
+    "status": "scraped",
+    "tags": [
+      "editare video",
+      "producție multimedia"
+    ],
+    "matchPercentage": 85,
+    "reason": "Creator de conținut video, folosește direct competențele de editare și producție media, la nivel entry."
+  },
+  {
+    "url": "https://www.fives.ro/job/tehnician-sunet-tehnician-lumini-tehnician-video",
+    "title": "Tehnician Sunet / Tehnician Lumini / Tehnician Video , Tehnic",
+    "company": "FIVES INTERNATIONAL SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.567Z",
+    "status": "scraped",
+    "tags": [
+      "sunet",
+      "video"
+    ],
+    "matchPercentage": 78,
+    "reason": "Tehnician sunet/lumini/video pentru evenimente și scene, potrivit competențelor audio-video și de scenă, la nivel de absolvent."
+  }
+]
