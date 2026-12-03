@@ -13,8 +13,8 @@
       "editare video",
       "producție multimedia"
     ],
-    "matchPercentage": 85,
-    "reason": "Creator de conținut video, folosește direct competențele de editare și producție media, la nivel entry."
+    "matchPercentage": 82,
+    "reason": "Creare de conținut video folosește direct editarea video și producția multimedia, la nivel entry."
   },
   {
     "url": "https://www.fives.ro/job/tehnician-sunet-tehnician-lumini-tehnician-video",
@@ -28,9 +28,9 @@
     "status": "scraped",
     "tags": [
       "sunet",
-      "video"
+      "practici de scenă"
     ],
-    "matchPercentage": 78,
-    "reason": "Tehnician sunet/lumini/video pentru evenimente și scene, potrivit competențelor audio-video și de scenă, la nivel de absolvent."
+    "matchPercentage": 80,
+    "reason": "Tehnician sunet/lumini/video pentru spectacole folosește direct competențele de sunet și practici de scenă, entry-level."
   }
 ]
