@@ -7,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.544Z",
+    "date": "2026-12-03T17:59:32.045Z",
     "status": "scraped",
     "tags": [
-      "editare video",
-      "producție multimedia"
+      "producție video",
+      "media digitală"
     ],
-    "matchPercentage": 82,
-    "reason": "Creare de conținut video folosește direct editarea video și producția multimedia, la nivel entry."
+    "matchPercentage": 85,
+    "reason": "Creator de conținut video folosește direct competențele de producție audiovisuală și media digitală, la nivel de entry."
   },
   {
     "url": "https://www.fives.ro/job/tehnician-sunet-tehnician-lumini-tehnician-video",
@@ -24,13 +24,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.567Z",
+    "date": "2026-12-03T17:59:31.933Z",
     "status": "scraped",
     "tags": [
-      "sunet",
-      "practici de scenă"
+      "tehnică sunet",
+      "video"
     ],
     "matchPercentage": 80,
-    "reason": "Tehnician sunet/lumini/video pentru spectacole folosește direct competențele de sunet și practici de scenă, entry-level."
+    "reason": "Tehnician sunet/lumini/video pentru spectacol și evenimente, direct relevant și destinat absolvenților la început."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.063Z",
+    "status": "scraped",
+    "tags": [
+      "elaborare proiecte",
+      "dosare finanțare"
+    ],
+    "matchPercentage": 62,
+    "reason": "Nivel junior potrivit și sarcini de elaborare de proiecte și dosare de finanțare, competență transferabilă din pregătirea ta, deși nu e specific cultural."
   }
 ]
