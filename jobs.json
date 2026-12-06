@@ -8,47 +8,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:13:24.854Z",
+    "date": "2026-12-05T15:04:21.985Z",
     "status": "scraped",
     "tags": [
-      "Editare video",
-      "Imagine de film"
+      "montaj video",
+      "imagine de film"
     ],
-    "matchPercentage": 85,
-    "reason": "Video maker care filmează, montează și face color grading și sunet, folosind direct competențe audiovizuale la nivel entry/mid."
-  },
-  {
-    "url": "https://www.fives.ro/job/tehnician-sunet-tehnician-lumini-tehnician-video",
-    "title": "Tehnician Sunet / Tehnician Lumini / Tehnician Video , Tehnic",
-    "company": "FIVES INTERNATIONAL SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.933Z",
-    "status": "scraped",
-    "tags": [
-      "Sunet",
-      "Tehnică de scenă"
-    ],
-    "matchPercentage": 78,
-    "reason": "Tehnician sunet/lumini/video pentru spectacole, potrivit pe artele spectacolului și tehnică de scenă la nivel de început."
-  },
-  {
-    "url": "https://pompeulei.ro/cariere/creator-continut-video",
-    "title": "Creator continut video",
-    "company": "POMPEULEI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.045Z",
-    "status": "scraped",
-    "tags": [
-      "Conținut video",
-      "Editare video"
-    ],
-    "matchPercentage": 70,
-    "reason": "Rol de creație de conținut video, potrivit pe zona audiovizuală și media digitală, deși descrierea e sumară."
+    "matchPercentage": 82,
+    "reason": "Video maker care filmează și montează conținut audiovisual, folosind direct competențele de imagine, montaj și postproducție la nivel entry/mid."
   }
 ]
